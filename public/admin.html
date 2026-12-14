@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MessMate | Admin</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">Mess<span>Mate</span></a><nav><a href="/">Student View</a><a class="active" href="/admin.html">Admin</a></nav></header>
+  <main class="container admin-container">
+    <section class="hero compact"><div><p class="eyebrow">CONTROL CENTER</p><h1>Mess <span>management.</span></h1><p class="muted">Update the food schedule and availability for students.</p></div></section>
+    <section id="loginPanel" class="panel login-panel">
+      <h2>Admin sign in</h2><p class="muted">Demo credentials: admin / mess123</p>
+      <form id="loginForm"><label>Username<input id="username" required value="admin"></label><label>Password<input id="password" type="password" required placeholder="Enter password"></label><button class="button primary">Login</button><p id="loginMessage" class="message"></p></form>
+    </section>
+    <section id="adminContent" hidden>
+      <div class="admin-grid">
+        <form id="menuForm" class="panel form-panel">
+          <p class="eyebrow">MENU EDITOR</p><h2>Add food item</h2>
+          <label>Day<select id="newDay"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>
+          <label>Meal<select id="newMeal"><option>Breakfast</option><option>Lunch</option><option>Snacks</option><option>Dinner</option></select></label>
+          <label>Food name<input id="newName" required placeholder="e.g. Dosa & chutney"></label>
+          <label>Description<input id="newDescription" placeholder="Short description"></label>
+          <label class="check-label"><input id="newAvailable" type="checkbox" checked> Available now</label>
+          <button class="button primary">Add to menu</button><p id="adminMessage" class="message"></p>
+        </form>
+        <div class="panel admin-list-panel"><p class="eyebrow">LIVE MENU CONTROL</p><h2>Manage menu</h2><div id="adminMenuList"></div></div>
+      </div>
+      <section class="panel admin-feedback"><p class="eyebrow">STUDENT VOICE</p><h2>All reviews & feedback</h2><div id="adminReviews"></div></section>
+    </section>
+    <footer>MessMate <span>•</span> Admin control center</footer>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

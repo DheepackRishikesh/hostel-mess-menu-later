@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MessMate | Hostel Food</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Mess<span>Mate</span></a>
+    <nav><a class="active" href="/">Student View</a><a href="/admin.html">Admin</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR HOSTEL FOOD, YOUR VOICE</p>
+        <h1>What's cooking <span>today?</span></h1>
+        <p class="muted">Check the menu, see live availability and help improve every meal with your feedback.</p>
+      </div>
+      <div class="hero-badge"><span class="pulse"></span> MENU BOARD <small>Updated by hostel admin</small></div>
+    </section>
+
+    <section class="toolbar">
+      <div><label for="dayFilter">Select day</label><select id="dayFilter">
+        <option>All</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+      </select></div>
+      <div><label for="mealFilter">Meal</label><select id="mealFilter">
+        <option>All</option><option>Breakfast</option><option>Lunch</option><option>Snacks</option><option>Dinner</option>
+      </select></div>
+      <div class="stats"><strong id="availableCount">0</strong><span>Available items</span></div>
+    </section>
+
+    <section>
+      <div class="section-heading"><div><p class="eyebrow">TODAY'S MENU BOARD</p><h2>Food schedule</h2></div><span class="muted" id="menuCount">Loading menu...</span></div>
+      <div id="menuGrid" class="menu-grid"></div>
+    </section>
+
+    <section class="review-section">
+      <div class="section-heading"><div><p class="eyebrow">MAKE YOUR VOICE COUNT</p><h2>Rate your meal</h2></div></div>
+      <div class="review-layout">
+        <form id="reviewForm" class="panel form-panel">
+          <label>Your name<input id="studentName" required placeholder="Enter your name"></label>
+          <label>Food item<input id="foodName" required placeholder="e.g. Idli & Sambar"></label>
+          <label>Your rating</label>
+          <div class="stars" id="starPicker" aria-label="Choose rating">
+            <button type="button" data-rating="1">★</button><button type="button" data-rating="2">★</button>
+            <button type="button" data-rating="3">★</button><button type="button" data-rating="4">★</button>
+            <button type="button" data-rating="5">★</button>
+          </div>
+          <input type="hidden" id="ratingValue" value="5">
+          <label>Your feedback<textarea id="comment" rows="4" placeholder="Tell us about taste, quality or quantity..."></textarea></label>
+          <button class="button primary" type="submit">Submit review <span>→</span></button>
+          <p id="reviewMessage" class="message"></p>
+        </form>
+        <div class="panel reviews-panel"><div class="section-heading"><div><p class="eyebrow">STUDENT OPINIONS</p><h2>Recent reviews</h2></div></div><div id="reviewsList"></div></div>
+      </div>
+    </section>
+    <footer>MessMate <span>•</span> Better meals start with honest feedback.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

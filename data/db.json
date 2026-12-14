@@ -1,0 +1,62 @@
+{
+  "menu": [
+    {
+      "id": "101",
+      "day": "Monday",
+      "meal": "Breakfast",
+      "name": "Idli & Sambar",
+      "description": "4 idlis with sambar and chutney",
+      "available": false
+    },
+    {
+      "id": "103",
+      "day": "Monday",
+      "meal": "Snacks",
+      "name": "Samosa",
+      "description": "2 pieces with tea",
+      "available": false
+    },
+    {
+      "id": "104",
+      "day": "Monday",
+      "meal": "Dinner",
+      "name": "Chapati & Paneer Gravy",
+      "description": "3 chapatis",
+      "available": true
+    },
+    {
+      "id": "105",
+      "day": "Tuesday",
+      "meal": "Breakfast",
+      "name": "Pongal & Vada",
+      "description": "Pongal with coconut chutney",
+      "available": true
+    },
+    {
+      "id": "1797230870170",
+      "day": "Tuesday",
+      "meal": "Breakfast",
+      "name": "dosa",
+      "description": "",
+      "available": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1797230937206",
+      "student": "dheepack",
+      "food": "idli",
+      "rating": 5,
+      "comment": "bad",
+      "date": "2026-12-14T06:48:57.207Z"
+    },
+    {
+      "id": "r1",
+      "student": "Demo Student",
+      "food": "Idli & Sambar",
+      "rating": 4,
+      "comment": "Good taste and quantity.",
+      "date": "2026-12-14T07:00:00.000Z"
+    }
+  ]
+}
